@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "place": "Savar, Dhaka",
+    "title": "Nandan Park",
+    "shortDescription": "A popular amusement park with water rides, ideal for day-long picnics.",
+    "price": 300,
+    "image":"https://i.ibb.co.com/chf549Cw/images-3.jpg"
+  },
+  {
+    "id": 2,
+    "place": "Gazipur",
+    "title": "Bhawal National Park",
+    "shortDescription": "A lush forest area perfect for family picnics and nature walks.",
+    "price": 100,
+    "image":"https://i.ibb.co.com/cX7pNDcg/images-4.jpg"
+  },
+  {
+    "id": 3,
+    "place": "Narayanganj",
+    "title": "Sonargaon Folk Arts Museum",
+    "shortDescription": "Historic site with cultural displays and picnic facilities.",
+    "price": 150,
+    "image":"https://i.ibb.co.com/2GZ9FMH/2560px-Sonargaon-Folk-Art-and-Craft-Museum-31000427270.jpg"
+  },
+  {
+    "id": 4,
+    "place": "Comilla",
+    "title": "Mainamati Ruins",
+    "shortDescription": "Archaeological site surrounded by greenery and picnic spots.",
+    "price": 120,
+    "image":"https://i.ibb.co.com/GvYrkdQL/The-History-of-the-Mainamati-Ruins-Comilla-F.jpg"
+  },
+  {
+    "id": 5,
+    "place": "Rangamati",
+    "title": "Kaptai Lake",
+    "shortDescription": "Scenic lake offering boat rides and ideal picnic settings.",
+    "price": 200,
+    "image":"https://i.ibb.co.com/cXK1jNMM/images-5.jpg"
+  },
+  {
+    "id": 6,
+    "place": "Cox’s Bazar",
+    "title": "Inani Beach",
+    "shortDescription": "Quiet beach with coral stones, perfect for seaside picnics.",
+    "price": 250,
+    "image":"https://i.ibb.co.com/xtqrMMfJ/1520043075905.jpg"
+  }
+]
